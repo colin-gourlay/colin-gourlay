@@ -77,10 +77,18 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 <!-- ACTIVITY_START -->
 ## 📡 Recent Activity
 
-- 🐛 **Closed issue** in [`colin-gourlay/sundown-sessions`](https://github.com/colin-gourlay/sundown-sessions) — _Audit HTTP security posture of the Sundown Sessions website_ `27 Nov 2026`
-- 🔀 **Opened PR** in [`colin-gourlay/sundown-sessions`](https://github.com/colin-gourlay/sundown-sessions) — __ `27 Nov 2026`
+- 🔀 **Opened PR** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — __ `28 Nov 2026`
+- 🐛 **Closed issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: preserve uninterrupted audio across site navigation_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: complete WCAG accessibility and usability audit_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: preserve uninterrupted audio across site navigation_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: model and communicate playback, buffering and error states_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: design and implement a first-class compact mobile layout_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: add an expandable full player for deeper listening context_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: integrate live artist and track metadata_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: show dynamic programme artwork with sensible fallback_ `28 Nov 2026`
+- 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: apply a restrained dark Sundown Radio visual identity_ `28 Nov 2026`
 
-<sub>Last updated: 28 November 2026 at 19:06 UTC</sub>
+<sub>Last updated: 28 November 2026 at 20:06 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -88,16 +96,16 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 <!-- REPOS_START -->
 ## 🗂️ Repositories
 
+- [**qwerty**](https://github.com/colin-gourlay/qwerty)  `TypeScript`
 - [**sundown-sessions**](https://github.com/colin-gourlay/sundown-sessions) — Automated radio show platform combining a Hugo site with a custom .NET pipeline for music ingestion, metadata enrichment, and continuous publishing.  `C#` ⭐ 1
 - [**todoist-playbook**](https://github.com/colin-gourlay/todoist-playbook) — A Todoist productivity playbook with reusable templates, weekly review systems, and automation-ready workflows for power users.  `Python` ⭐ 4
-- [**qwerty**](https://github.com/colin-gourlay/qwerty)  `TypeScript`
 - [**art-school-dance**](https://github.com/colin-gourlay/art-school-dance)  `HTML` ⭐ 1
 - [**github-copilot**](https://github.com/colin-gourlay/github-copilot)
 - [**listenarr**](https://github.com/colin-gourlay/listenarr)
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 28 November 2026 at 19:06 UTC</sub>
+<sub>Last updated: 28 November 2026 at 20:06 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -118,7 +126,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 `C#` ×9 · `Python` ×5 · `TypeScript` ×4 · `Go` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Perl` ×1 · `Dockerfile` ×1
 
-<sub>Last updated: 28 November 2026 at 19:06 UTC</sub>
+<sub>Last updated: 28 November 2026 at 20:06 UTC</sub>
 <!-- STARS_END -->
 
 ---
