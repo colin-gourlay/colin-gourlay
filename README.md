@@ -88,7 +88,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: add an expandable full player for deeper listening context_ `28 Nov 2026`
 - 🐛 **Opened issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: integrate live artist and track metadata_ `28 Nov 2026`
 
-<sub>Last updated: 29 November 2026 at 08:09 UTC</sub>
+<sub>Last updated: 29 November 2026 at 09:07 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -105,7 +105,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 29 November 2026 at 08:09 UTC</sub>
+<sub>Last updated: 29 November 2026 at 09:07 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -126,7 +126,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 `C#` ×9 · `Python` ×5 · `TypeScript` ×4 · `Go` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Perl` ×1 · `Dockerfile` ×1
 
-<sub>Last updated: 29 November 2026 at 08:09 UTC</sub>
+<sub>Last updated: 29 November 2026 at 09:07 UTC</sub>
 <!-- STARS_END -->
 
 ---
