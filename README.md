@@ -88,7 +88,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - 🐛 **Closed issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: apply a restrained dark Sundown Radio visual identity_ `29 Nov 2026`
 - 🔀 **Opened PR** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — __ `28 Nov 2026`
 
-<sub>Last updated: 3 December 2026 at 08:13 UTC</sub>
+<sub>Last updated: 3 December 2026 at 09:11 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -105,7 +105,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 3 December 2026 at 08:13 UTC</sub>
+<sub>Last updated: 3 December 2026 at 09:11 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -119,14 +119,14 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - [**cncf/velocity**](https://github.com/cncf/velocity) — 🚅Track development velocity  `Shell` ⭐ 226
 - [**obsidianmd/obsidian-help**](https://github.com/obsidianmd/obsidian-help) — Help documentation for Obsidian.  `JavaScript` ⭐ 2,107
 - [**avantadore/PolymorphRestApi**](https://github.com/avantadore/PolymorphRestApi) — Demonstrating how to build an Api with Polymorph classes  `C#` ⭐ 1
-- [**metabrainz/musicbrainz-server**](https://github.com/metabrainz/musicbrainz-server) — Server for the MusicBrainz project (website, API, database tools)  `Perl` ⭐ 1,121
+- [**metabrainz/musicbrainz-server**](https://github.com/metabrainz/musicbrainz-server) — Server for the MusicBrainz project (website, API, database tools)  `Perl` ⭐ 1,122
 - [**avatar29A/MusicBrainz**](https://github.com/avatar29A/MusicBrainz) — Implementation MusicBrainz API 2.0 (C#)  `C#` ⭐ 71
 
 ### 🗺️ Language Interests
 
 `C#` ×9 · `Python` ×5 · `TypeScript` ×4 · `Go` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Perl` ×1 · `Dockerfile` ×1
 
-<sub>Last updated: 3 December 2026 at 08:13 UTC</sub>
+<sub>Last updated: 3 December 2026 at 09:11 UTC</sub>
 <!-- STARS_END -->
 
 ---
