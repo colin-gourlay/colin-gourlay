@@ -88,7 +88,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - 🐛 **Closed issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: apply a restrained dark Sundown Radio visual identity_ `29 Nov 2026`
 - 🔀 **Opened PR** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — __ `28 Nov 2026`
 
-<sub>Last updated: 7 December 2026 at 13:08 UTC</sub>
+<sub>Last updated: 7 December 2026 at 14:08 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -105,7 +105,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 7 December 2026 at 13:08 UTC</sub>
+<sub>Last updated: 7 December 2026 at 14:08 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -126,7 +126,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 `C#` ×9 · `Python` ×5 · `TypeScript` ×4 · `Go` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Perl` ×1 · `Dockerfile` ×1
 
-<sub>Last updated: 7 December 2026 at 13:08 UTC</sub>
+<sub>Last updated: 7 December 2026 at 14:08 UTC</sub>
 <!-- STARS_END -->
 
 ---
