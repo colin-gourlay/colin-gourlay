@@ -88,7 +88,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - 🐛 **Closed issue** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — _Player: apply a restrained dark Sundown Radio visual identity_ `29 Nov 2026`
 - 🔀 **Opened PR** in [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) — __ `28 Nov 2026`
 
-<sub>Last updated: 11 December 2026 at 23:08 UTC</sub>
+<sub>Last updated: 12 December 2026 at 00:23 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -105,7 +105,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 11 December 2026 at 23:08 UTC</sub>
+<sub>Last updated: 12 December 2026 at 00:23 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -116,7 +116,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 ### 🕐 Recently Starred
 
 - [**AdaCore/gnatstudio**](https://github.com/AdaCore/gnatstudio) — GNAT Studio is a powerful and lightweight IDE for Ada and SPARK.  `Ada` ⭐ 536
-- [**gastownhall/beads**](https://github.com/gastownhall/beads) — Beads - A memory upgrade for your coding agent  `Go` ⭐ 29,587
+- [**gastownhall/beads**](https://github.com/gastownhall/beads) — Beads - A memory upgrade for your coding agent  `Go` ⭐ 29,589
 - [**cncf/velocity**](https://github.com/cncf/velocity) — 🚅Track development velocity  `Shell` ⭐ 226
 - [**obsidianmd/obsidian-help**](https://github.com/obsidianmd/obsidian-help) — Help documentation for Obsidian.  `JavaScript` ⭐ 2,116
 - [**avantadore/PolymorphRestApi**](https://github.com/avantadore/PolymorphRestApi) — Demonstrating how to build an Api with Polymorph classes  `C#` ⭐ 1
@@ -126,7 +126,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 `C#` ×9 · `Python` ×5 · `Go` ×3 · `TypeScript` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Ada` ×1 · `Perl` ×1
 
-<sub>Last updated: 11 December 2026 at 23:08 UTC</sub>
+<sub>Last updated: 12 December 2026 at 00:23 UTC</sub>
 <!-- STARS_END -->
 
 ---
