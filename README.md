@@ -79,9 +79,8 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 - 🔨 **Pushed** to [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) `29 Nov 2026`
 - 🔨 **Pushed** to [`colin-gourlay/qwerty`](https://github.com/colin-gourlay/qwerty) `28 Nov 2026`
-- 🔨 **Pushed** to [`colin-gourlay/sundown-sessions`](https://github.com/colin-gourlay/sundown-sessions) `27 Nov 2026`
 
-<sub>Last updated: 30 December 2026 at 11:06 UTC</sub>
+<sub>Last updated: 30 December 2026 at 12:09 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -98,7 +97,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 30 December 2026 at 11:06 UTC</sub>
+<sub>Last updated: 30 December 2026 at 12:09 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -119,7 +118,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 `C#` ×9 · `Python` ×5 · `Go` ×3 · `TypeScript` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Ada` ×1 · `Perl` ×1
 
-<sub>Last updated: 30 December 2026 at 11:06 UTC</sub>
+<sub>Last updated: 30 December 2026 at 12:09 UTC</sub>
 <!-- STARS_END -->
 
 ---
