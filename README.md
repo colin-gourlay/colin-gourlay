@@ -79,7 +79,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 _No recent public activity found._
 
-<sub>Last updated: 1 January 2027 at 17:05 UTC</sub>
+<sub>Last updated: 1 January 2027 at 18:07 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -96,7 +96,7 @@ _No recent public activity found._
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 1 January 2027 at 17:05 UTC</sub>
+<sub>Last updated: 1 January 2027 at 18:07 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -117,7 +117,7 @@ _No recent public activity found._
 
 `C#` ×9 · `Python` ×5 · `Go` ×3 · `TypeScript` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Ada` ×1 · `Perl` ×1
 
-<sub>Last updated: 1 January 2027 at 17:05 UTC</sub>
+<sub>Last updated: 1 January 2027 at 18:07 UTC</sub>
 <!-- STARS_END -->
 
 ---
