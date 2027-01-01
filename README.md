@@ -79,7 +79,7 @@ A structured, opinionated productivity system: reusable Todoist templates, weekl
 
 _No recent public activity found._
 
-<sub>Last updated: 1 January 2027 at 10:06 UTC</sub>
+<sub>Last updated: 1 January 2027 at 11:06 UTC</sub>
 <!-- ACTIVITY_END -->
 
 ---
@@ -96,7 +96,7 @@ _No recent public activity found._
 - [**github-actions**](https://github.com/colin-gourlay/github-actions)
 - [**foam2**](https://github.com/colin-gourlay/foam2)  `SCSS`
 
-<sub>Last updated: 1 January 2027 at 10:06 UTC</sub>
+<sub>Last updated: 1 January 2027 at 11:06 UTC</sub>
 <!-- REPOS_END -->
 
 ---
@@ -107,7 +107,7 @@ _No recent public activity found._
 ### 🕐 Recently Starred
 
 - [**AdaCore/gnatstudio**](https://github.com/AdaCore/gnatstudio) — GNAT Studio is a powerful and lightweight IDE for Ada and SPARK.  `Ada` ⭐ 537
-- [**gastownhall/beads**](https://github.com/gastownhall/beads) — Beads - A memory upgrade for your coding agent  `Go` ⭐ 29,991
+- [**gastownhall/beads**](https://github.com/gastownhall/beads) — Beads - A memory upgrade for your coding agent  `Go` ⭐ 29,990
 - [**cncf/velocity**](https://github.com/cncf/velocity) — 🚅Track development velocity  `Shell` ⭐ 226
 - [**obsidianmd/obsidian-help**](https://github.com/obsidianmd/obsidian-help) — Help documentation for Obsidian.  `JavaScript` ⭐ 2,144
 - [**avantadore/PolymorphRestApi**](https://github.com/avantadore/PolymorphRestApi) — Demonstrating how to build an Api with Polymorph classes  `C#` ⭐ 1
@@ -117,7 +117,7 @@ _No recent public activity found._
 
 `C#` ×9 · `Python` ×5 · `Go` ×3 · `TypeScript` ×3 · `Shell` ×2 · `JavaScript` ×2 · `Ada` ×1 · `Perl` ×1
 
-<sub>Last updated: 1 January 2027 at 10:06 UTC</sub>
+<sub>Last updated: 1 January 2027 at 11:06 UTC</sub>
 <!-- STARS_END -->
 
 ---
